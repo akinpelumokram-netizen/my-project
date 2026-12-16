@@ -15,7 +15,7 @@ export default defineConfig({
         contact: resolve(__dirname, 'contact.html'),
         blog: resolve(__dirname, 'blog.html'),
         portfolio: resolve(__dirname, 'portfolio.html'),
-        blog_post1: resolve(__dirname, 'blog-post1.html'),
+        blog_post: resolve(__dirname, 'blog-post.html'),
         blog_post2: resolve(__dirname, 'blog-post2.html'),
         blog_post3: resolve(__dirname, 'blog-post3.html'),
         blog_post4: resolve(__dirname, 'blog-post4.html'),
