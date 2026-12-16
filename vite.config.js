@@ -1,6 +1,9 @@
 import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
-import { resolve } from "path";
+import { resolve, dirname } from "path";
+import { fileURLToPath } from "url";
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
   plugins: [tailwindcss()],
@@ -11,6 +14,7 @@ export default defineConfig({
         about: resolve(__dirname, 'about.html'),
         contact: resolve(__dirname, 'contact.html'),
         blog: resolve(__dirname, 'blog.html'),
+        portfolio: resolve(__dirname, 'portfolio.html'),
         blog_post1: resolve(__dirname, 'blog-post1.html'),
         blog_post2: resolve(__dirname, 'blog-post2.html'),
         blog_post3: resolve(__dirname, 'blog-post3.html'),
